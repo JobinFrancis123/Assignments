@@ -42,7 +42,7 @@ let currentYear: number = 2023;
 console.log(`Current year: ${currentYear}`);
 
 //11.Number of followers on a social media platform: 1,000,000
-let numberOfFollowers: number = 1000000;
+let numberOfFollowers: string = "1,000,000";
 console.log(`Number of followers on a social media platform: ${numberOfFollowers}`);
 
 //12.Rating of a movie: 7.5
