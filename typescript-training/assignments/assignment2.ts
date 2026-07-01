@@ -4,7 +4,9 @@ let creditScore: number = 750;
 let income: number = 55000.0;
 let isEmployed: boolean = true;
 let debtToIncomeRatio: number = 35.0;
-
+function checkLoanEligibility() {
+    c
+}
 if (creditScore > 750) {
     console.log(`${customerName} is eligible to get the loan`);
 }
